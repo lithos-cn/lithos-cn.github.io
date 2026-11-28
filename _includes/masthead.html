@@ -27,7 +27,13 @@
 
           {%- for lang in site.languages -%}
             {%- if lang != site.active_lang -%}
-              {%- capture lang_href -%}{% if lang != site.default_lang %}{{ site.baseurl }}/{{ lang }}{% endif %}{{ page.permalink_lang[lang] | default: "/" }}{%- endcapture -%}
+              {%- assign cur_url = page.url -%}
+              {%- if site.active_lang != site.default_lang -%}
+                {%- capture cur_prefix -%}/{{ site.active_lang }}{%- endcapture -%}
+                {%- assign cur_url = cur_url | remove_first: cur_prefix -%}
+              {%- endif -%}
+              {%- if cur_url == "" or cur_url == nil -%}{%- assign cur_url = "/" -%}{%- endif -%}
+              {%- capture lang_href -%}{{ site.baseurl }}{% if lang != site.default_lang %}/{{ lang }}{% endif %}{{ cur_url }}{%- endcapture -%}
               <li class="masthead__menu-item">
                 <a {% static_href %}href="{{ lang_href }}"{% endstatic_href %}>
                   {%- if lang == 'zh' -%}中文
