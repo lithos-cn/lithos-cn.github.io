@@ -27,15 +27,8 @@
 
           {%- for lang in site.languages -%}
             {%- if lang != site.active_lang -%}
-              {%- assign cur_url = page.url -%}
-              {%- if site.active_lang != site.default_lang -%}
-                {%- capture cur_prefix -%}/{{ site.active_lang }}{%- endcapture -%}
-                {%- assign cur_url = cur_url | remove_first: cur_prefix -%}
-              {%- endif -%}
-              {%- if cur_url == "" or cur_url == nil -%}{%- assign cur_url = "/" -%}{%- endif -%}
-              {%- capture lang_href -%}{{ site.baseurl }}{% if lang != site.default_lang %}/{{ lang }}{% endif %}{{ cur_url }}{%- endcapture -%}
               <li class="masthead__menu-item">
-                <a {% static_href %}href="{{ lang_href }}"{% endstatic_href %}>
+                <a class="lang-switch" data-lang="{{ lang }}" href="/">
                   {%- if lang == 'zh' -%}中文
                   {%- elsif lang == 'en' -%}English
                   {%- else -%}{{ lang }}
@@ -60,3 +53,21 @@
     </div>
   </div>
 </div>
+
+<script>
+(function () {
+  var path = window.location.pathname;
+  var isEn = /^\/en(\/|$)/.test(path);
+  var links = document.querySelectorAll('.lang-switch');
+  for (var i = 0; i < links.length; i++) {
+    var target = links[i].getAttribute('data-lang');
+    var href = path;
+    if (target === 'en' && !isEn) {
+      href = '/en' + path;
+    } else if (target !== 'en' && isEn) {
+      href = path.replace(/^\/en/, '') || '/';
+    }
+    links[i].setAttribute('href', href);
+  }
+})();
+</script>
