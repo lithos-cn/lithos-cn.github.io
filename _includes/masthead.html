@@ -27,8 +27,15 @@
 
           {%- for lang in site.languages -%}
             {%- if lang != site.active_lang -%}
+              {%- assign cur_url = page.url -%}
+              {%- if site.active_lang != site.default_lang -%}
+                {%- capture cur_prefix -%}/{{ site.active_lang }}{%- endcapture -%}
+                {%- assign cur_url = cur_url | remove_first: cur_prefix -%}
+              {%- endif -%}
+              {%- if cur_url == "" or cur_url == nil -%}{%- assign cur_url = "/" -%}{%- endif -%}
+              {%- capture lang_href -%}{{ site.baseurl }}{% if lang != site.default_lang %}/{{ lang }}{% endif %}{{ cur_url }}{%- endcapture -%}
               <li class="masthead__menu-item">
-                <a class="lang-switch" data-lang="{{ lang }}" href="/">
+                <a class="lang-switch" data-lang="{{ lang }}" {% static_href %}href="{{ lang_href }}"{% endstatic_href %}>
                   {%- if lang == 'zh' -%}中文
                   {%- elsif lang == 'en' -%}English
                   {%- else -%}{{ lang }}
@@ -67,7 +74,7 @@
     } else if (target !== 'en' && isEn) {
       href = path.replace(/^\/en/, '') || '/';
     }
-    links[i].setAttribute('href', href);
+    links[i].setAttribute('href', href.replace(/\/\//g, '/'));
   }
 })();
 </script>
