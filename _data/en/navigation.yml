@@ -1,5 +1,7 @@
 main:
   - title: "Blog"
     url: /en/posts/
+  - title: "Projects"
+    url: /en/projects/
   - title: "About"
     url: /en/about/
