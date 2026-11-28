@@ -1,15 +1,12 @@
-# ===================== 测试版配置（所有占位符之后替换） =====================
 # 使用 Minimal Mistakes 主题（gem 方式）
 theme: minimal-mistakes-jekyll
 
 # 站点标题（显示在顶部导航栏左侧）
-title: "测试站点"
-name: "测试用户"
-description: "一句话简介（测试）"
+title: "李路实 Li Lushi"
+name: "李路实 Li Lushi"
+description: "BEng student at UESTC & UofG · Simulation Automation · Multi-instrumentalist"
 
 url: "https://lithos-cn.github.io"
-# 如果你保留仓库名 lithos.github.io（不改成 lithos-cn.github.io），需要额外加一行：
-# baseurl: "/lithos.github.io"
 
 locale: "zh-CN"
 timezone: "Asia/Shanghai"
@@ -33,17 +30,18 @@ include: ["_pages"]
 
 # ===================== 作者信息（左侧作者栏） =====================
 author:
-  name: "测试用户"
-  avatar: "/images/profile.svg"     # 测试用占位头像，正式版换成 /images/profile.jpg
-  bio: "这里是简介，正式版再改"
-  location: "地球"
+  name: "李路实 Li Lushi"
+  avatar: "/images/profile.svg"     # 占位头像，换成照片时改为 /images/profile.jpg
+  bio: "BEng @ UESTC & UofG · Simulation Automation · Keyboardist"
+  location: "成都 Chengdu, P.R.C"
+  employer: "UESTC & University of Glasgow"
   links:
     - label: "GitHub"
       icon: "fab fa-github"
-      url: "https://github.com/"
+      url: "https://github.com/lithos-cn"
     - label: "Email"
       icon: "fas fa-envelope"
-      url: "mailto:test@example.com"
+      url: "mailto:2960031L@student.gla.ac.uk"
 
 # ===================== 默认布局 =====================
 defaults:

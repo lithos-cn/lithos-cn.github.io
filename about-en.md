@@ -7,4 +7,10 @@ lang: en
 page_id: about
 ---
 
-Write your self-introduction here (who you are, what you do, and why you started this blog).
+Lushi Li is currently a BEng student in Electrical and Electronic Engineering at UESTC and UofG (joint degree program).
+
+His research interest lies in Simulation Automation, which aims to build an efficient workflow for simulation as well as optimization, including the construction of module scripts for automation and the algorithms used in optimization.
+
+He is now mainly working on his final year project, which aims to improve the automation optimization workflow with simulation software including FDTD and HFSS, under Prof. Jun Zhou's mentorship.
+
+He is also a multi-instrumentalist who has been involved in several cover band programs and original works. He is currently a pianist/keyboardist of a jazz quartet and a keyboardist/guitarist of a duet with a singer-songwriter. He has had training in classical piano, and became a self-trained keyboard player with the ability of playing in different styles, including acoustic piano, vintage keyboard, electric organ and synthesizer.
