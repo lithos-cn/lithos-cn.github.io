@@ -9,9 +9,9 @@ page_id: projects
 
 ## Research
 
-**[FYP: Scripting Methodologies to Automate FDTD Solutions Tasks](https://github.com/lithos-cn/FYP-Scripting_methodologies_to_automate_FDTD_Solutions_tasks)**
+**[FYP: Parameterized FDTD Simulation Automation for Photonic Devices](https://github.com/lithos-cn/FYP-Scripting_methodologies_to_automate_FDTD_Solutions_tasks)**
 
-Working repository for my final year project. It explores using Ansys Lumerical FDTD's built-in scripting to build parameterized models, configure and run simulations, and extract results, checked against manual modelling to form a reusable electromagnetic simulation workflow.
+My final year project. Using Ansys Lumerical FDTD's built-in scripting to turn modelling, prepare-only, solving, metric extraction and reporting into a configurable, reproducible workflow that stops on error and keeps the evidence, with a local engineering workbench on top (parameter tables, runs, history and result comparison). Two physically independent devices validate the shared infrastructure: a nanohole array converted into a parameterized template (`radius`, `thickness`), and a Y-branch waveguide splitter with 12 completed cases whose worst in-band guided-mode transmission is 86.8% — short of the 90% target, recorded as provisional rather than smoothed over. The repository holds the code, models and selected run reports; 7 GB of solver output and reference material stay local.
 
 **[8 GHz SIW Slot Antenna (HFSS Models)](https://github.com/lithos-cn/siw-slot-antenna-hfss)**
 
