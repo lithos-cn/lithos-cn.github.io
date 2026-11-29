@@ -1,0 +1,8 @@
+# Jekyll build and cache output
+_site/
+.jekyll-cache/
+.jekyll-metadata
+
+# OS noise
+Thumbs.db
+.DS_Store
