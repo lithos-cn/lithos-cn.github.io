@@ -8,7 +8,7 @@ description: "BEng student at UESTC & UofG · Simulation Automation · Multi-ins
 
 url: "https://lithos-cn.github.io"
 
-locale: "zh-CN"
+locale: "en"
 timezone: "Asia/Shanghai"
 
 plugins:
@@ -20,8 +20,8 @@ plugins:
   - jekyll-polyglot
 
 # 多语言（中英切换）
-languages: ["zh", "en"]
-default_lang: "zh"
+languages: ["en", "zh"]
+default_lang: "en"
 exclude_from_localization: ["assets", "images", "javascript", "css", "sitemap.xml", "feed.xml"]
 parallel_localization: true
 

@@ -1,7 +1,7 @@
 main:
   - title: "博客"
-    url: /posts/
+    url: /zh/posts/
   - title: "项目"
-    url: /projects/
+    url: /zh/projects/
   - title: "关于"
-    url: /about/
+    url: /zh/about/

@@ -4,6 +4,7 @@ layout: single
 author_profile: true
 permalink: /projects/
 lang: zh
+locale: "zh-CN"
 page_id: projects
 ---
 

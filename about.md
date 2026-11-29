@@ -4,6 +4,7 @@ layout: single
 author_profile: true
 permalink: /about/
 lang: zh
+locale: "zh-CN"
 page_id: about
 ---
 

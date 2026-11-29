@@ -27,15 +27,11 @@
 
           {%- for lang in site.languages -%}
             {%- if lang != site.active_lang -%}
-              {%- assign cur_url = page.url -%}
-              {%- if site.active_lang != site.default_lang -%}
-                {%- capture cur_prefix -%}/{{ site.active_lang }}{%- endcapture -%}
-                {%- assign cur_url = cur_url | remove_first: cur_prefix -%}
-              {%- endif -%}
-              {%- if cur_url == "" or cur_url == nil -%}{%- assign cur_url = "/" -%}{%- endif -%}
-              {%- capture lang_href -%}{{ site.baseurl }}{% if lang != site.default_lang %}/{{ lang }}{% endif %}{{ cur_url }}{%- endcapture -%}
               <li class="masthead__menu-item">
-                <a class="lang-switch" data-lang="{{ lang }}" {% static_href %}href="{{ lang_href }}"{% endstatic_href %}>
+                <a class="lang-switch"
+                   data-lang="{{ lang }}"
+                   data-default="{% if lang == site.default_lang %}true{% else %}false{% endif %}"
+                   href="{% if lang == site.default_lang %}/{% else %}/{{ lang }}/{% endif %}">
                   {%- if lang == 'zh' -%}中文
                   {%- elsif lang == 'en' -%}English
                   {%- else -%}{{ lang }}
@@ -44,6 +40,7 @@
               </li>
             {%- endif -%}
           {%- endfor -%}
+          <li class="masthead__menu-item" id="lang-prefixes" data-prefixes="{% for l in site.languages %}{% if l != site.default_lang %}{{ l }}{% unless forloop.last %},{% endunless %}{% endif %}{% endfor %}" hidden></li>
         </ul>
         {% if site.search == true %}
         <button class="search__toggle" type="button">
@@ -63,18 +60,22 @@
 
 <script>
 (function () {
+  var meta = document.getElementById('lang-prefixes');
+  var prefixes = (meta && meta.getAttribute('data-prefixes') || '').split(',').filter(Boolean);
   var path = window.location.pathname;
-  var isEn = /^\/en(\/|$)/.test(path);
-  var links = document.querySelectorAll('.lang-switch');
-  for (var i = 0; i < links.length; i++) {
-    var target = links[i].getAttribute('data-lang');
-    var href = path;
-    if (target === 'en' && !isEn) {
-      href = '/en' + path;
-    } else if (target !== 'en' && isEn) {
-      href = path.replace(/^\/en/, '') || '/';
+  var base = path;
+  for (var i = 0; i < prefixes.length; i++) {
+    var p = '/' + prefixes[i];
+    if (path === p || path.indexOf(p + '/') === 0) {
+      base = path.slice(p.length) || '/';
+      break;
     }
-    links[i].setAttribute('href', href.replace(/\/\//g, '/'));
+  }
+  var links = document.querySelectorAll('.lang-switch');
+  for (var j = 0; j < links.length; j++) {
+    var lang = links[j].getAttribute('data-lang');
+    var isDefault = links[j].getAttribute('data-default') === 'true';
+    links[j].setAttribute('href', isDefault ? base : '/' + lang + base);
   }
 })();
 </script>
