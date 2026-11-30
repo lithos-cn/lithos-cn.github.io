@@ -32,7 +32,7 @@ include: ["_pages"]
 author:
   name: "李路实 Li Lushi"
   avatar: "/images/profile.jpg"
-  bio: "<br><i class='fas fa-fw fa-envelope'></i> lushi.roger.li@outlook.com"
+  email: "lushi.roger.li@outlook.com"
   location: "成都 Chengdu, P.R.C"
   employer: "UESTC & University of Glasgow"
   links:
