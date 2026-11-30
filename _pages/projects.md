@@ -20,6 +20,14 @@ page_id: projects
 
 ---
 
+## 竞赛团队项目 Team Project
+
+**[超声波触发 LoRa 遥测 + 后备电池 RTC](https://github.com/lithos-cn/tdps-lora-rtc)**
+
+TDPS 智能车项目（UESTC 格拉斯哥学院 92 队）中我负责的子系统：小车通过 50 cm 拱门时，需用 LoRa 上报当前时刻、队伍编号与名称、以及比赛用时（mm:ss）。包含 EWM22A LoRa 链路（STM32F411，USART6）、HC-SR04 拱门检测，以及靠 CR2032 + LSE 维持走时的 RTC，使断电后时间仍然正确。
+
+---
+
 ## 课程项目 Coursework
 
 **[智能储物柜监测（Mbed）](https://github.com/lithos-cn/smart-locker-mbed)**
@@ -33,6 +41,14 @@ NUCLEO-L432KC 平台上的课程实验合集：按键调光与调试、ARM 汇�
 **[STOP 标志检测（MATLAB）](https://github.com/lithos-cn/stop-sign-detection-matlab)**
 
 数字图像处理课程团队项目。用传统图像处理方法定位 STOP 标志、估计八个顶点，并以归一化互相关（NCC）给出匹配分数。
+
+---
+
+## 网页小项目 Web
+
+**[减法合成器（网页版）](https://github.com/lithos-cn/subtractive-synth-demo)**
+
+单文件、零依赖的浏览器合成器，用 Web Audio API 构建：振荡器、滤波器、ADSR 包络、LFO 跳线调制、过载与延迟，附稳定触发的示波器与频谱。可[直接试玩](https://lithos-cn.github.io/subtractive-synth-demo/)。
 
 ---
 

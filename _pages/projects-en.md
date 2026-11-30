@@ -19,6 +19,14 @@ Saved Ansys HFSS projects for a substrate integrated waveguide (SIW) slot-antenn
 
 ---
 
+## Team Project
+
+**[Ultrasonic-triggered LoRa Telemetry with a Battery-backed RTC](https://github.com/lithos-cn/tdps-lora-rtc)**
+
+The subsystem I owned in the TDPS autonomous-car project (Team 92, UESTC Glasgow College): while the car passes under a 50 cm arch it reports the time of day, team number and name, and the elapsed race time over LoRa. Covers the EWM22A LoRa link (STM32F411 over USART6), HC-SR04 arch detection, and a CR2032 / LSE real-time clock that keeps the transmitted time correct after power-off.
+
+---
+
 ## Coursework
 
 **[Smart Locker Monitoring (Mbed)](https://github.com/lithos-cn/smart-locker-mbed)**
@@ -32,6 +40,14 @@ Selected NUCLEO-L432KC coursework: button-controlled LED brightness, ARM assembl
 **[STOP Sign Detection (MATLAB)](https://github.com/lithos-cn/stop-sign-detection-matlab)**
 
 A digital image processing team project using classical methods to locate a STOP sign, estimate its eight vertices, and report a normalized cross-correlation matching score.
+
+---
+
+## Web
+
+**[Subtractive Synth (browser)](https://github.com/lithos-cn/subtractive-synth-demo)**
+
+A single-file, dependency-free browser synthesizer built on the Web Audio API: oscillator, filter, ADSR envelope, patchable LFO modulation, overdrive and delay, with a triggered oscilloscope and spectrum display. [Play it here](https://lithos-cn.github.io/subtractive-synth-demo/).
 
 ---
 
