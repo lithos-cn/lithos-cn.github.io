@@ -19,15 +19,11 @@ Saved Ansys HFSS projects for a substrate integrated waveguide (SIW) slot-antenn
 
 ---
 
-## Team Project
+## Coursework
 
 **[Ultrasonic-triggered LoRa Telemetry with a Battery-backed RTC](https://github.com/lithos-cn/tdps-lora-rtc)**
 
-The subsystem I owned in the TDPS autonomous-car project (Team 92, UESTC Glasgow College): while the car passes under a 50 cm arch it reports the time of day, team number and name, and the elapsed race time over LoRa. Covers the EWM22A LoRa link (STM32F411 over USART6), HC-SR04 arch detection, and a CR2032 / LSE real-time clock that keeps the transmitted time correct after power-off.
-
----
-
-## Coursework
+The subsystem I owned in the TDPS autonomous-car course project (Team 92, UESTC Glasgow College): while the car passes under a 50 cm arch it reports the time of day, team number and name, and the elapsed race time over LoRa. Covers the EWM22A LoRa link (STM32F411 over USART6), HC-SR04 arch detection, and a CR2032 / LSE real-time clock that keeps the transmitted time correct after power-off.
 
 **[Smart Locker Monitoring (Mbed)](https://github.com/lithos-cn/smart-locker-mbed)**
 
