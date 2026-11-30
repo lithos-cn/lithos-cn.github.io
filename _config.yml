@@ -31,17 +31,14 @@ include: ["_pages"]
 # ===================== 作者信息（左侧作者栏） =====================
 author:
   name: "李路实 Li Lushi"
-  avatar: "/images/profile.svg"     # 占位头像，换成照片时改为 /images/profile.jpg
-  bio: "BEng @ UESTC & UofG · Simulation Automation · Keyboardist"
+  avatar: "/images/profile.jpg"
+  bio: "BEng @ UESTC & UofG · Simulation Automation · Keyboardist<br>lushi.roger.li@outlook.com"
   location: "成都 Chengdu, P.R.C"
   employer: "UESTC & University of Glasgow"
   links:
-    - label: "GitHub"
+    - label: "github.com/lithos-cn"
       icon: "fab fa-github"
       url: "https://github.com/lithos-cn"
-    - label: "Email"
-      icon: "fas fa-envelope"
-      url: "mailto:2960031L@student.gla.ac.uk"
 
 # ===================== 默认布局 =====================
 defaults:
