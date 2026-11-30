@@ -8,7 +8,7 @@ search: false
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
 @import "minimal-mistakes";
 
-/* 左侧作者栏：名字、网址等链接悬停时不改变颜色、不出现下划线 */
+/* 左侧作者栏：链接悬停时不变色、不出现下划线 */
 .author__content a,
 .author__content a:hover,
 .author__content a:focus,
@@ -25,32 +25,9 @@ search: false
   filter: none;
 }
 
-/* 侧栏：头像更大、水平居中；名字居中；邮箱 / 住址 / 网址左对齐 */
+/* 头像放大（其余排版全部用主题默认，避免渲染差异） */
 @media (min-width: 1024px) {
   .author__avatar img {
     max-width: 180px;
   }
-}
-
-.author__avatar {
-  text-align: center;
-}
-
-.author__name {
-  text-align: center;
-}
-
-.author__bio {
-  text-align: left;
-  padding-left: 0;
-  font-size: 12px;
-}
-
-.author__bio i {
-  width: 1.25em;
-  text-align: center;
-}
-
-.author__urls {
-  font-size: 12px;
 }
