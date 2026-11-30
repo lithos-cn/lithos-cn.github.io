@@ -1,0 +1,26 @@
+---
+# 站点自定义样式：覆盖主题默认值
+search: false
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+/* 左侧作者栏：名字、网址等链接悬停时不改变颜色、不出现下划线 */
+.author__content a,
+.author__content a:hover,
+.author__content a:focus,
+.author__urls a,
+.author__urls a:hover,
+.author__urls a:focus {
+  color: #3d4144;
+  text-decoration: none;
+}
+
+.author__avatar img,
+.author__avatar img:hover {
+  opacity: 1;
+  filter: none;
+}
