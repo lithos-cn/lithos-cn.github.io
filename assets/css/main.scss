@@ -31,3 +31,8 @@ search: false
     max-width: 180px;
   }
 }
+
+/* 窄侧栏下让图标占位略窄一点，邮箱一行能放下 */
+.author__urls i.fa-fw {
+  width: 1em;
+}
