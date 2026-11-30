@@ -2,9 +2,9 @@
 title: About
 layout: single
 author_profile: true
-permalink: /about/
+permalink: /
 lang: en
-page_id: about
+page_id: home
 ---
 
 Lushi Li is currently a BEng student in Electrical and Electronic Engineering at UESTC and UofG (joint degree program).
@@ -21,6 +21,15 @@ He is also a multi-instrumentalist who has been involved in several cover band p
 
 ## Leadership & Services
 
-He has led several band projects. As the leader of one of the big bands in the university's electro-acoustic music ensemble, he received the title "Outstanding Member of the UESTC Student Art Troupe, 2024–2025". This involved acting as the liaison to find performance opportunities, coordinating members' schedules, organising rehearsals, and personally taking charge of the promotional audio/video material and audio equipment.
+He has led several band projects. As the leader of one of the big bands in the university's electro instrument ensemble, he received the title "Outstanding Member of the UESTC Student Art Troupe, 2024–2025". This involved acting as the liaison to find performance opportunities, coordinating members' schedules, organising rehearsals, and personally taking charge of the promotional audio/video material and audio equipment.
 
-As a core member of the university's Ginkgo Guitar Club and Ginkgo Electro-acoustic Club, he has planned and taken part in numerous performances, including the Ginkgo Guitar Club set at the UESTC 2025 "Talent Show", and the club booths at the 2025 and 2026 "Hundred Clubs" orientation fairs.
+As a core member of the university's Ginkgo Guitar Club and Ginkgo Electro Instrument Club, he has planned and taken part in numerous performances, including the Ginkgo Guitar Club set at the UESTC 2025 "Talent Show", and the club booths at the 2025 and 2026 "Hundred Clubs" orientation fairs.
+
+## Recent Posts
+
+{% assign posts = site.posts | where: "lang", site.active_lang %}
+{% for post in posts limit: 5 %}
+- [{{ post.title }}]({{ post.url | relative_url }}) — {{ post.date | date: "%Y-%m-%d" }}
+{% endfor %}
+
+[All posts →]({{ '/posts/' | relative_url }})
