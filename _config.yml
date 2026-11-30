@@ -32,7 +32,7 @@ include: ["_pages"]
 author:
   name: "李路实 Li Lushi"
   avatar: "/images/profile.jpg"
-  bio: "BEng @ UESTC & UofG · Simulation Automation · Keyboardist<br>lushi.roger.li@outlook.com"
+  bio: "<br>lushi.roger.li@outlook.com"
   location: "成都 Chengdu, P.R.C"
   employer: "UESTC & University of Glasgow"
   links:
