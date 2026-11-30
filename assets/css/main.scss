@@ -36,3 +36,15 @@ search: false
 .author__urls i.fa-fw {
   width: 1em;
 }
+
+/* 1024–1279 的窄侧栏比邮箱宽度窄，稍微加宽这一档 */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .sidebar {
+    width: 230px;
+  }
+
+  .page {
+    width: calc(100% - 230px);
+    padding-inline-end: 230px;
+  }
+}
