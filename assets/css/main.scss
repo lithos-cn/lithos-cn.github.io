@@ -37,6 +37,11 @@ search: false
   width: 1em;
 }
 
+/* 名字与下方信息之间留出更多间距 */
+.author__content {
+  margin-bottom: 1.2em;
+}
+
 /* 1024–1279 的窄侧栏比邮箱宽度窄，稍微加宽这一档 */
 @media (min-width: 1024px) and (max-width: 1279px) {
   .sidebar {
