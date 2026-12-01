@@ -42,6 +42,10 @@ NUCLEO-L432KC 平台上的课程实验合集：按键调光与调试、ARM 汇�
 
 ## 网页小项目 Web
 
+**[树音琴行排练室预约小程序](https://github.com/lithos-cn/rehearsal-booking)**
+
+为树音琴行写的排练室预约小程序：学生选日期、看时段、在线预约，琴行员工在后台查看/撤销预约并锁定不可约时段。技术栈是微信小程序前端 + Cloudflare Workers + D1（SQLite），后端跑在 Cloudflare 免费额度内，不产生服务器费用。实现了微信登录、JWT 鉴权、订阅消息通知，以及运营者/管理员两级权限。
+
 **[减法合成器（网页版）](https://github.com/lithos-cn/subtractive-synth-demo)**
 
 单文件、零依赖的浏览器合成器，用 Web Audio API 构建：振荡器、滤波器、ADSR 包络、LFO 跳线调制、过载与延迟，附稳定触发的示波器与频谱。可[直接试玩](https://lithos-cn.github.io/subtractive-synth-demo/)。

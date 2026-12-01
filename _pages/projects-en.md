@@ -41,6 +41,10 @@ A digital image processing team project using classical methods to locate a STOP
 
 ## Web
 
+**[Rehearsal Room Booking Mini Program](https://github.com/lithos-cn/rehearsal-booking)**
+
+A WeChat mini program built for Shuyin Music: students pick a date, see available slots and book online, while staff review or cancel bookings and lock unavailable slots from a back office. Stack: WeChat mini program frontend, Cloudflare Workers and D1 (SQLite) — the backend runs inside Cloudflare's free tier, so there is no server cost. Includes WeChat login, JWT auth, subscription-message notifications, and two staff permission levels (operator and admin).
+
 **[Subtractive Synth (browser)](https://github.com/lithos-cn/subtractive-synth-demo)**
 
 A single-file, dependency-free browser synthesizer built on the Web Audio API: oscillator, filter, ADSR envelope, patchable LFO modulation, overdrive and delay, with a triggered oscilloscope and spectrum display. [Play it here](https://lithos-cn.github.io/subtractive-synth-demo/).
