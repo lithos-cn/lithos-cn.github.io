@@ -42,6 +42,21 @@ search: false
   margin-bottom: 1.2em;
 }
 
+/* 正文里靠右浮动的图片：限制宽度，窄屏改为单独居中 */
+.page__content .align-right {
+  max-width: 45%;
+  margin: 0 0 1em 1.5em;
+}
+
+@media (max-width: 600px) {
+  .page__content .align-right {
+    float: none;
+    display: block;
+    max-width: 100%;
+    margin: 1em auto;
+  }
+}
+
 /* 1024–1279 的窄侧栏比邮箱宽度窄，稍微加宽这一档 */
 @media (min-width: 1024px) and (max-width: 1279px) {
   .sidebar {
