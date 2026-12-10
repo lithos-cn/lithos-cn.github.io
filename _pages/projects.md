@@ -14,9 +14,9 @@ page_id: projects
 
 本科毕业设计。一个本地网页工作台，从现有模型加一份 Excel 参数表出发，把"方案 → 准备/求解 → 结果提取 → 批量分析"做成可配置、可复现的流程。内置三个示例（薄膜求解、RAND / GA / PSO 优化、纯几何模板）。Windows 专用，基于 Ansys Lumerical 2024 R2。
 
-**[8 GHz SIW 缝隙天线（HFSS 模型）](https://github.com/lithos-cn/siw-slot-antenna-hfss)**
+**[8 GHz SIW 缝隙天线（设计、仿真与报告）](https://github.com/lithos-cn/siw-slot-antenna-hfss)**
 
-基片集成波导（SIW）缝隙天线设计的 Ansys HFSS 工程存档，目标频段 8 GHz，保留七个模型修订版本。
+面向 X 波段雷达应用的基片集成波导（SIW）缝隙天线设计：在 Rogers RT/duroid 5880（εᵣ = 2.2，0.508 mm）上做双纵缝结构，50 Ω 微带线经渐变过渡馈电，在 HFSS 中参数化优化。仿真结果：中心频率 8 GHz，S₁₁ 最低 −18.2 dB，−10 dB 带宽 233.8 MHz（2.92%），最大增益 5.94 dBi，辐射效率 96.45%。仓库包含 35 页完整报告、报告中第 5 节的五张结果图，以及产生这些结果的 HFSS 工程原文件。
 
 ---
 

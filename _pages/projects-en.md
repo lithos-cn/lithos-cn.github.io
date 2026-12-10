@@ -13,9 +13,9 @@ page_id: projects
 
 My final year project. A local web workbench that turns an existing model plus an Excel parameter table into a configurable, reproducible pipeline: plan, prepare and solve, extract results, then analyse batches. Ships with three demos (thin-film solve, RAND / GA / PSO optimisation, geometry-only template). Windows only, built on Ansys Lumerical 2024 R2.
 
-**[8 GHz SIW Slot Antenna (HFSS Models)](https://github.com/lithos-cn/siw-slot-antenna-hfss)**
+**[8 GHz SIW Slot Antenna — design, simulation and report](https://github.com/lithos-cn/siw-slot-antenna-hfss)**
 
-Saved Ansys HFSS projects for a substrate integrated waveguide (SIW) slot-antenna design study targeting 8 GHz, keeping seven project revisions.
+A substrate integrated waveguide (SIW) slot antenna for X-band radar at 8 GHz: two longitudinal slots on Rogers RT/duroid 5880 (εᵣ = 2.2, 0.508 mm), fed by a 50 Ω microstrip line through a tapered transition, with HFSS parametric optimisation. Simulated results: 8 GHz centre frequency, S₁₁ down to −18.2 dB, a 233.8 MHz (2.92%) −10 dB band, 5.94 dBi peak total gain and 96.45% radiation efficiency. The repository holds the 35-page report, the five result figures from Section 5, and the single HFSS project file that produced them.
 
 ---
 
