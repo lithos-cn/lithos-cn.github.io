@@ -10,9 +10,9 @@ page_id: projects
 
 ## 科研 Research
 
-**[FYP：面向光子器件的 FDTD 参数化仿真自动化](https://github.com/lithos-cn/FYP-Scripting_methodologies_to_automate_FDTD_Solutions_tasks)**
+**[FYP：FDTD 仿真工作台（参数化仿真自动化）](https://github.com/lithos-cn/FYP-Scripting_methodologies_to_automate_FDTD_Solutions_tasks)**
 
-本科毕业设计。用 Ansys Lumerical FDTD 的内置脚本把"建模 → 只准备 → 求解 → 指标提取 → 报告"做成可配置、可复现、出错即停止并留证的流程，配套一个本地工程工作台（参数表导入、运行、历史与结果对比）。
+本科毕业设计。一个本地网页工作台，从现有模型加一份 Excel 参数表出发，把"冻结方案 → 准备/求解 → 结果提取 → 批量分析"做成可配置、可复现的流程：方案在打开 CAD 之前先校验冻结，源模型始终不被修改（每个算例做哈希校验的只读拷贝），每个算例独立归档。内置三个示例（薄膜求解、RAND / GA / PSO 优化、纯几何模板）。Windows 专用，基于 Ansys Lumerical 2024 R2。
 
 **[8 GHz SIW 缝隙天线（HFSS 模型）](https://github.com/lithos-cn/siw-slot-antenna-hfss)**
 
