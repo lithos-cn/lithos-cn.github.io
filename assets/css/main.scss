@@ -46,6 +46,9 @@ search: false
 .page__content .align-right {
   max-width: 45%;
   margin: 0 0 1em 1.5em;
+  border: 1px solid #d8dce1;
+  padding: 4px;
+  background: #fff;
 }
 
 @media (max-width: 600px) {
