@@ -11,7 +11,7 @@ page_id: projects
 
 **[FYP: FDTD Simulation Workbench (parameterised simulation automation)](https://github.com/lithos-cn/FYP-Scripting_methodologies_to_automate_FDTD_Solutions_tasks)**
 
-My final year project. A local web workbench that turns an existing model plus an Excel parameter table into a configurable, reproducible pipeline: plan, prepare and solve, extract results, then analyse batches. Ships with three demos (thin-film solve, RAND / GA / PSO optimisation, geometry-only template). Windows only, built on Ansys Lumerical 2024 R2.
+My final year project. A local web workbench that turns an existing model plus an Excel parameter table into a configurable, reproducible pipeline: plan, prepare and solve, extract results, then analyse batches. In a controlled test on the same model, the time per parameter point fell to about a quarter for the automated route rather than manual (about 132 s by hand against about 34 s through the workbench). Ships with three demos (thin-film solve, RAND / GA / PSO optimisation, geometry-only template). Windows only, built on Ansys Lumerical 2024 R2.
 
 **[8 GHz SIW Slot Antenna — design, simulation and report](https://github.com/lithos-cn/siw-slot-antenna-hfss)**
 

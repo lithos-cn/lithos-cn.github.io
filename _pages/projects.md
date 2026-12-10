@@ -12,7 +12,7 @@ page_id: projects
 
 **[FYP：FDTD 仿真工作台（参数化仿真自动化）](https://github.com/lithos-cn/FYP-Scripting_methodologies_to_automate_FDTD_Solutions_tasks)**
 
-本科毕业设计。一个本地网页工作台，从现有模型加一份 Excel 参数表出发，把"方案 → 准备/求解 → 结果提取 → 批量分析"做成可配置、可复现的流程。内置三个示例（薄膜求解、RAND / GA / PSO 优化、纯几何模板）。Windows 专用，基于 Ansys Lumerical 2024 R2。
+本科毕业设计。一个本地网页工作台，从现有模型加一份 Excel 参数表出发，把"方案 → 准备/求解 → 结果提取 → 批量分析"做成可配置、可复现的流程。在同一模型上的手动/自动计时对比中，每个参数点的耗时从手动约 132 s 降到自动约 34 s，约为四分之一。内置三个示例（薄膜求解、RAND / GA / PSO 优化、纯几何模板）。Windows 专用，基于 Ansys Lumerical 2024 R2。
 
 **[8 GHz SIW 缝隙天线（设计、仿真与报告）](https://github.com/lithos-cn/siw-slot-antenna-hfss)**
 
